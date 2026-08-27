@@ -1265,14 +1265,15 @@
             </game-card>
 
             <!-- REUSABLE COMPONENT: GAME CARD 3 -->
-            <!-- <game-card 
-                title="Cargo Defense Game" 
-                desc="A systems-heavy protection defense concept mapped out using decoupled, event-driven architecture." 
-                tags="Architecture, Game Design, Systems"
-                category="cozy"
-                play-url="https://cozydev.itch.io/cargo-defense"
-                source-url="https://github.com/cozydev/cargo-defense">
-            </game-card> -->
+            <game-card 
+                title="Bird Hunter" 
+                desc="An engaging arcade hunting game featuring dynamic bird flight AI, precision target shooting, and stylized low-poly environments." 
+                tags="Unity, C#, Arcade, Low-Poly, WebGL"
+                category="physics"
+                play-url="https://lokesh7475.itch.io/bird-hunter"
+                images="images/bird_hunter1.jpg,images/bird_hunter2.png,images/bird_hunter3.png,images/bird_hunter4.jpg"
+                highlights="Arcade Target Shooting Mechanics: Designed precision target acquisition and aiming logic with dynamic collision detection.;Dynamic Bird Flight AI: Implemented procedural flight patterns and randomized spawning behaviors for flying targets.;Cozy Low-Poly Aesthetic: Crafted stylized low-poly nature environments with ambient audio and particle collision visual feedback.">
+            </game-card>
 
             <!-- REUSABLE COMPONENT: GAME CARD 4 -->
             <game-card 
@@ -1685,6 +1686,7 @@
                 super();
                 // Setup the image list (pointing to local images in images/)
                 this.imageList = [
+                    { name: 'Bird Hunter', src: 'images/bird_hunter1.jpg' },
                     { name: 'Poly Car Parkade', src: 'images/parkade3.jpg' },
                     { name: 'Procedural Maze', src: 'images/maze1.png' },
                     { name: 'Flappy Bird Clone', src: 'images/flappy4.png' },
@@ -1704,7 +1706,7 @@
                             <div class="carousel-images-track">
                                 ${this.imageList.map((img, idx) => `
                                     <div class="carousel-image-slide" data-index="${idx}">
-                                        <img src="${img.src}" alt="${img.name}">
+                                        <img src="${img.src}" alt="${img.name}" onerror="this.style.display='none';">
                                     </div>
                                 `).join('')}
                             </div>
