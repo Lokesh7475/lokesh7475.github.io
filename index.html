@@ -127,24 +127,25 @@
             background: rgba(22, 22, 37, 0.75);
         }
 
+        .logo-container,
+        .logo-container span {
+            font-family: 'Fredoka', sans-serif;
+            font-weight: 700;
+            color: var(--dark-text);
+        }
+
         .logo-container {
             display: flex;
             align-items: center;
             gap: 10px;
             text-decoration: none;
             font-size: 24px;
-            font-weight: 700;
+            transition: color var(--transition-speed) ease;
         }
 
-        .logo-icon {
-            width: 36px;
-            height: 36px;
-            fill: var(--primary-color);
-            transition: transform 0.3s ease, fill var(--transition-speed) ease;
-        }
-
-        .logo-container:hover .logo-icon {
-            transform: rotate(15deg) scale(1.1);
+        .logo-container:hover,
+        .logo-container:hover span {
+            color: var(--accent-color);
         }
 
         .header-actions {
