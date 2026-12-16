@@ -69,6 +69,10 @@
             color: var(--dark-text);
         }
 
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
             background-color: var(--bg-color);
             overflow-x: hidden;
@@ -287,6 +291,10 @@
             box-shadow: 0 2px 0 var(--shadow-color);
         }
 
+        .cozy-btn-secondary {
+            background-color: var(--primary-color);
+        }
+
 
         .hero {
             min-height: 85vh;
@@ -309,6 +317,21 @@
         .hero-text {
             flex: 1.1;
             max-width: 600px;
+        }
+
+        .hero-eyebrow {
+            display: inline-block;
+            background-color: var(--accent-light);
+            color: var(--dark-text);
+            border: 3px solid var(--border-color);
+            border-radius: 999px;
+            padding: 6px 16px;
+            margin-bottom: 18px;
+            font-family: 'Fredoka', sans-serif;
+            font-size: 15px;
+            font-weight: 700;
+            box-shadow: 0 4px 0 var(--shadow-color);
+            transition: background-color var(--transition-speed) ease, border-color var(--transition-speed) ease, color var(--transition-speed) ease, box-shadow var(--transition-speed) ease;
         }
 
         .hero-text h1 {
@@ -945,6 +968,10 @@
             nav {
                 right: 5%;
             }
+            .hero-eyebrow {
+                font-size: 13px;
+                padding: 5px 14px;
+            }
             .hero-text h1 {
                 font-size: 38px;
             }
@@ -1185,11 +1212,12 @@
     <section class="hero">
         <div class="hero-container">
             <div class="hero-text">
-                <h1>Hi, I make <span>cozy & satisfying</span> low-poly worlds.</h1>
-                <p>Crafting charming indie games using Unity, modeling stylized assets in Blender, and drawing crisp vector interfaces with Inkscape.</p>
+                <span class="hero-eyebrow">Game Developer &bull; Unity (3D &amp; 2D)</span>
+                <h1>Hi, I&rsquo;m Lokesh &mdash; I build and ship <span>playable 2D and 3D games</span>.</h1>
+                <p>I develop gameplay systems, AI, and responsive UI in Unity, model low-poly 3D assets in Blender, design clean vector interfaces in Inkscape, and optimize builds to run smoothly on WebGL and mobile.</p>
                 <div class="hero-buttons">
-                    <cozy-btn text="Explore My Worlds" color="var(--accent-color)" onclick="document.getElementById('games').scrollIntoView({behavior: 'smooth'})"></cozy-btn>
-                    <cozy-btn text="Get In Touch" color="var(--primary-color)" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})"></cozy-btn>
+                    <a href="#games" class="cozy-btn">Play My Games</a>
+                    <a href="#contact" class="cozy-btn cozy-btn-secondary">Contact Me</a>
                 </div>
             </div>
 
@@ -1209,15 +1237,15 @@
 
 
     <section class="showcase" id="games">
-        <h2>My Stylized Games</h2>
-        <p class="showcase-subtitle">Satisfying interactions and cozy atmospheres made from scratch.</p>
+        <h2>Playable Games</h2>
+        <p class="showcase-subtitle">Browser-ready 2D and 3D games built from scratch.</p>
 
 
         <div class="filter-bar">
             <button class="filter-btn active" data-filter="all">All Projects</button>
-            <button class="filter-btn" data-filter="cozy">Cozy Dioramas</button>
-            <button class="filter-btn" data-filter="physics">Physics Sandboxes</button>
-            <button class="filter-btn" data-filter="3dart">3D Art & Assets</button>
+            <button class="filter-btn" data-filter="3d">3D Games</button>
+            <button class="filter-btn" data-filter="2d">2D &amp; Arcade</button>
+            <button class="filter-btn" data-filter="3dart">3D Art &amp; Assets</button>
         </div>
 
         <div class="grid-container">
@@ -1226,7 +1254,7 @@
                 title="Demolition Derby"
                 desc="A 3D low-poly demolition derby built in Unity, featuring Car AI, collision damage, and destructible arena props."
                 tags="Unity, URP, C#, Low-Poly, WebGL"
-                category="physics"
+                category="3d 3dart"
                 icon="car"
                 play-url="https://lokesh7475.itch.io/demolition-derby"
                 images="images/demolition_derby1.jpg,images/demolition_derby2.jpg,images/demolition_derby3.jpg,images/demolition_derby4.jpg"
@@ -1238,7 +1266,7 @@
                 title="Poly Car Parkade"
                 desc="A low-poly 3D isometric car parking game made with Unity, featuring AI traffic, custom Blender assets, and WebGL optimization."
                 tags="Unity, Blender, C#, Isometric, WebGL"
-                category="physics"
+                category="3d 3dart"
                 icon="car"
                 play-url="https://lokesh7475.itch.io/poly-car-parkade"
                 images="images/parkade1.jpg,images/parkade2.jpg,images/parkade3.jpg,images/parkade4.jpg"
@@ -1250,7 +1278,7 @@
                 title="Procedural Maze Generator"
                 desc="A real-time Unity procedural environment generator utilizing Randomized Depth-First Search and Recursive Backtracker algorithms."
                 tags="Unity, C#, Algorithms, Procedural"
-                category="cozy"
+                category="3d"
                 icon="maze"
                 play-url="https://lokesh7475.itch.io/maze-generator"
                 images="images/maze1.png,images/maze2.png"
@@ -1262,7 +1290,7 @@
                 title="Bird Hunter"
                 desc="An arcade bird hunting game featuring 5 distinct enemy archetypes, 10-tier weapon upgrades, unlockable arenas, and escalating waves."
                 tags="Unity, C#, Arcade, Low-Poly, WebGL"
-                category="physics"
+                category="2d"
                 icon="bird"
                 play-url="https://lokesh7475.itch.io/bird-hunter"
                 images="images/bird_hunter1.jpg,images/bird_hunter2.png,images/bird_hunter3.png,images/bird_hunter4.jpg"
@@ -1274,7 +1302,7 @@
                 title="Legacy Flappy Bird Clone"
                 desc="A Java desktop game featuring Story levels, Free Mode, custom Figma UI assets, and a MySQL account and leaderboard backend."
                 tags="Java, MySQL, JDBC, Swing, Retro"
-                category="physics"
+                category="2d"
                 icon="bird"
                 source-url="https://github.com/Lokesh7475/Flappy_bird"
                 images="images/flappy1.png,images/flappy2.png,images/flappy3.png,images/flappy4.png,images/flappy5.png"
@@ -1300,7 +1328,7 @@
 
             <div class="about-content">
                 <h2>My Creative Toolkit</h2>
-                <p>I build interactive dioramas and cozy game mechanics. Over the past 3 years, I've honed my pipeline between Unity's game logic, Blender's stylized flat-shading asset modeling, and Inkscape's grid vector UI layout. I focus on high-performance web and standalone games that wiggle, bounce, and react to players.</p>
+                <p>I build complete game loops, responsive controls, and lightweight 3D/2D assets. Working across Unity (C#), Blender, and Inkscape, I handle gameplay programming, state-machine AI, UI architecture, and frame-rate optimization for smooth WebGL and mobile builds.</p>
 
                 <div class="skills-grid">
                     <div class="skill-item">Unity & C#</div>
@@ -1383,7 +1411,7 @@
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M512 96L127.9 96C110.3 96 96 110.5 96 128.3L96 511.7C96 529.5 110.3 544 127.9 544L512 544C529.6 544 544 529.5 544 511.7L544 128.3C544 110.5 529.6 96 512 96zM231.4 480L165 480L165 266.2L231.5 266.2L231.5 480L231.4 480zM198.2 160C219.5 160 236.7 177.2 236.7 198.5C236.7 219.8 219.5 237 198.2 237C176.9 237 159.7 219.8 159.7 198.5C159.7 177.2 176.9 160 198.2 160zM480.3 480L413.9 480L413.9 376C413.9 351.2 413.4 319.3 379.4 319.3C344.8 319.3 339.5 346.3 339.5 374.2L339.5 480L273.1 480L273.1 266.2L336.8 266.2L336.8 295.4L337.7 295.4C346.6 278.6 368.3 260.9 400.6 260.9C467.8 260.9 480.3 305.2 480.3 362.8L480.3 480z"/></svg>
             </a>
         </div>
-        <p>&copy; 2026 Lokesh Chaurasia. Made with ☕, low-poly geometries & cozy math.</p>
+        <p>&copy; <span id="copyrightYear" style="color: inherit; font: inherit;">2026</span> Lokesh Chaurasia.</p>
     </footer>
 
 
@@ -1652,16 +1680,13 @@
                 super();
 
                 this.imageList = [
-                    { name: 'Bird Hunter', src: 'images/bird_hunter1.jpg' },
-                    { name: 'Poly Car Parkade', src: 'images/parkade3.jpg' },
-                    { name: 'Procedural Maze', src: 'images/maze1.png' },
+                    { name: 'Demolition Derby', src: 'gifs/Demolition_Derby_Gameplay-animation.gif' },
+                    { name: 'Bird Hunter', src: 'gifs/Bird_Hunter_Gameplay-animation.gif' },
+                    { name: 'Poly Car Parkade', src: 'gifs/Poly_Car_Parkade_Gameplay-animation.gif' },
+                    { name: 'Procedural Maze', src: 'gifs/Maze_Generator-animation.gif' },
                     { name: 'Flappy Bird Clone', src: 'images/flappy4.png' },
                 ];
                 this.currentIndex = 0;
-                this.isPlaying = true;
-                this.slideInterval = null;
-                this.intervalTime = 4000;
-                this.isVisible = false;
             }
 
             connectedCallback() {
@@ -1685,7 +1710,6 @@
 
                         <div class="carousel-controls-overlay">
                             <button class="carousel-nav-btn prev-btn" aria-label="Previous image">&larr;</button>
-                            <button class="carousel-nav-btn play-btn" aria-label="Play/Pause">❚❚</button>
                             <span class="carousel-name-label">Image Title</span>
                             <button class="carousel-nav-btn next-btn" aria-label="Next image">&rarr;</button>
                         </div>
@@ -1693,57 +1717,20 @@
                 `;
 
                 this.track = this.querySelector('.carousel-images-track');
-                this.playBtn = this.querySelector('.play-btn');
                 this.label = this.querySelector('.carousel-name-label');
 
 
                 this.querySelector('.prev-btn').addEventListener('click', (e) => {
                     e.stopPropagation();
                     this.cycleImage(-1);
-                    this.resetAutoplayIfPlaying();
                 });
                 this.querySelector('.next-btn').addEventListener('click', (e) => {
                     e.stopPropagation();
                     this.cycleImage(1);
-                    this.resetAutoplayIfPlaying();
-                });
-                this.playBtn.addEventListener('click', (e) => {
-                    e.stopPropagation();
-                    this.togglePlay();
-                });
-
-
-                this.addEventListener('mouseenter', () => {
-                    this.pauseAutoplay();
-                });
-                this.addEventListener('mouseleave', () => {
-                    if (this.isPlaying) {
-                        this.startAutoplay();
-                    }
                 });
 
 
                 this.updateSlide();
-
-
-                this.observer = new IntersectionObserver((entries) => {
-                    entries.forEach(entry => {
-                        this.isVisible = entry.isIntersecting;
-                        if (this.isVisible) {
-                            if (this.isPlaying) {
-                                this.startAutoplay();
-                            }
-                        } else {
-                            this.pauseAutoplay();
-                        }
-                    });
-                }, { threshold: 0.1 });
-                this.observer.observe(this);
-            }
-
-            disconnectedCallback() {
-                this.pauseAutoplay();
-                if (this.observer) this.observer.disconnect();
             }
 
             updateSlide() {
@@ -1762,39 +1749,6 @@
             cycleImage(dir) {
                 this.currentIndex = (this.currentIndex + dir + this.imageList.length) % this.imageList.length;
                 this.updateSlide();
-            }
-
-            startAutoplay() {
-                this.pauseAutoplay();
-                this.slideInterval = setInterval(() => {
-                    this.cycleImage(1);
-                }, this.intervalTime);
-            }
-
-            pauseAutoplay() {
-                if (this.slideInterval) {
-                    clearInterval(this.slideInterval);
-                    this.slideInterval = null;
-                }
-            }
-
-            resetAutoplayIfPlaying() {
-                if (this.isPlaying && this.isVisible) {
-                    this.startAutoplay();
-                }
-            }
-
-            togglePlay() {
-                this.isPlaying = !this.isPlaying;
-                if (this.isPlaying) {
-                    this.playBtn.textContent = '❚❚';
-                    if (this.isVisible) {
-                        this.startAutoplay();
-                    }
-                } else {
-                    this.playBtn.textContent = '▶';
-                    this.pauseAutoplay();
-                }
             }
         }
         customElements.define('cozy-image-carousel', CozyImageCarousel);
@@ -2346,9 +2300,9 @@
 
                     wrappers.forEach(wrapper => {
                         const card = wrapper.querySelector('game-card');
-                        const cardCategory = card.getAttribute('category');
+                        const cardCategories = (card.getAttribute('category') || '').split(/\s+/).filter(Boolean);
 
-                        if (filter === 'all' || cardCategory === filter) {
+                        if (filter === 'all' || cardCategories.includes(filter)) {
                             wrapper.classList.remove('hide');
 
                             wrapper.style.opacity = '0';
@@ -2427,6 +2381,11 @@
                         hamburgerBtn.setAttribute('aria-label', 'Open menu');
                     }
                 });
+            }
+
+            const copyrightYear = document.getElementById('copyrightYear');
+            if (copyrightYear) {
+                copyrightYear.textContent = new Date().getFullYear();
             }
         });
     </script>
