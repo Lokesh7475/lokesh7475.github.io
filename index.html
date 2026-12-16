@@ -4,18 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lokesh Chaurasia</title>
-    
-    <!-- Preconnect to Google Fonts for speed -->
+
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
 
     <style>
-        /* ==========================================================================
-           1. DESIGN SYSTEM & ROOT variables
-           ========================================================================== */
+
         :root {
-            /* Day Theme Colors */
+
             --bg-color: #FAF6EE;
             --primary-color: #6C8E75;
             --primary-light: #EAF2EC;
@@ -24,11 +22,11 @@
             --dark-text: #3D3A34;
             --text-muted: #6E685E;
             --card-bg: #FFFFFF;
-            
+
             --border-color: #3D3A34;
             --border-width: 4px;
             --shadow-color: #3D3A34;
-            
+
             --grid-bg: #EAF2EC;
             --cloud-color: #FFFFFF;
             --cloud-display: block;
@@ -40,7 +38,7 @@
         }
 
         [data-theme="night"] {
-            /* Night Theme Colors */
+
             --bg-color: #161625;
             --primary-color: #8C7CB8;
             --primary-light: #25243E;
@@ -49,11 +47,11 @@
             --dark-text: #EFE9E2;
             --text-muted: #A49FBD;
             --card-bg: #1F1F35;
-            
+
             --border-color: #0F0F1A;
             --border-width: 4px;
             --shadow-color: #0F0F1A;
-            
+
             --grid-bg: #1D1D32;
             --cloud-color: #2F2F4E;
             --cloud-display: none;
@@ -62,9 +60,7 @@
             --sun-display: none;
         }
 
-        /* ==========================================================================
-           2. GLOBAL RESET & BASE STYLES
-           ========================================================================== */
+
         * {
             box-sizing: border-box;
             margin: 0;
@@ -79,11 +75,11 @@
             transition: background-color var(--transition-speed) ease, color var(--transition-speed) ease;
             position: relative;
             min-height: 100vh;
-            -ms-overflow-style: none;  /* IE and Edge */
-            scrollbar-width: none;  /* Firefox */
+            -ms-overflow-style: none;
+            scrollbar-width: none;
         }
 
-        /* Hide scrollbar globally (Chrome, Safari, Opera) */
+
         ::-webkit-scrollbar {
             display: none;
         }
@@ -103,9 +99,7 @@
             z-index: 10;
         }
 
-        /* ==========================================================================
-           3. HEADER & NAVIGATION (Glassmorphism & Theme Toggle)
-           ========================================================================== */
+
         header {
             position: sticky;
             top: 0;
@@ -160,7 +154,7 @@
             gap: 30px;
         }
 
-        /* Playful Hamburger Button */
+
         .hamburger-btn {
             display: none;
             flex-direction: column;
@@ -180,8 +174,8 @@
             height: 4px;
             background-color: var(--dark-text);
             border-radius: 4px;
-            transition: transform var(--transition-speed) cubic-bezier(0.175, 0.885, 0.32, 1.275), 
-                        opacity var(--transition-speed) ease, 
+            transition: transform var(--transition-speed) cubic-bezier(0.175, 0.885, 0.32, 1.275),
+                        opacity var(--transition-speed) ease,
                         background-color var(--transition-speed) ease;
         }
 
@@ -226,7 +220,7 @@
             width: 100%;
         }
 
-        /* Playful Theme Toggler */
+
         .theme-toggle-btn {
             background: none;
             border: none;
@@ -263,9 +257,7 @@
             fill: #FFD166 !important;
         }
 
-        /* ==========================================================================
-           4. SQUEEZE AND STRETCH BUTTONS
-           ========================================================================== */
+
         .cozy-btn {
             background-color: var(--accent-color);
             color: white;
@@ -295,9 +287,7 @@
             box-shadow: 0 2px 0 var(--shadow-color);
         }
 
-        /* ==========================================================================
-           5. HERO SECTION (Layout, Drifting Clouds & 3D Diorama Frame)
-           ========================================================================== */
+
         .hero {
             min-height: 85vh;
             display: flex;
@@ -355,7 +345,7 @@
             position: relative;
         }
 
-        /* Hand-drawn low-poly 3D frame */
+
         .lowpoly-frame {
             width: 480px;
             height: 320px;
@@ -408,7 +398,7 @@
             opacity: 0;
         }
 
-        /* Cozy Model controls overlay styling */
+
         .model-controls-overlay {
             position: absolute;
             bottom: 12px;
@@ -468,9 +458,7 @@
             100% { transform: translateY(-15px) rotate(1.5deg); }
         }
 
-        /* ==========================================================================
-           6. SHOWCASE SECTION (Category filter & Game cards grid)
-           ========================================================================== */
+
         .showcase {
             padding: 150px 10% 120px 10%;
             background-color: var(--grid-bg);
@@ -491,7 +479,7 @@
             transition: color var(--transition-speed) ease;
         }
 
-        /* Cozy Filters */
+
         .filter-bar {
             display: flex;
             justify-content: center;
@@ -538,7 +526,7 @@
             margin: 0 auto;
         }
 
-        /* Game Card Custom Styling */
+
         .game-card {
             background-color: var(--card-bg);
             border: var(--border-width) solid var(--border-color);
@@ -618,7 +606,7 @@
             transition: background-color var(--transition-speed) ease, border-color var(--transition-speed) ease;
         }
 
-        /* Card visibility transitions and sizing */
+
         .card-wrapper {
             flex: 1 1 320px;
             max-width: 360px;
@@ -643,9 +631,7 @@
             max-height: 560px;
         }
 
-        /* ==========================================================================
-           7. ABOUT & SKILLS SECTION (Timeline, progress metrics)
-           ========================================================================== */
+
         .about-section {
             padding: 150px 10% 120px 10%;
         }
@@ -706,7 +692,7 @@
             margin-bottom: 30px;
         }
 
-        /* Cute sketchy progress skill list */
+
         .skills-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -734,9 +720,7 @@
             background-color: var(--primary-light);
         }
 
-        /* ==========================================================================
-           8. CONTACT SECTION (Playful sketchy form with validations)
-           ========================================================================== */
+
         .contact-section {
             padding: 150px 10% 120px 10%;
             background-color: var(--grid-bg);
@@ -767,7 +751,7 @@
             transition: background-color var(--transition-speed) ease, border-color var(--transition-speed) ease, box-shadow var(--transition-speed) ease;
         }
 
-        /* Social connections grid */
+
         .social-connect-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -813,7 +797,7 @@
             font-weight: 700;
             color: var(--dark-text);
         }
-        
+
         .social-connect-card .social-handle {
             font-size: 14px;
             color: var(--text-muted);
@@ -823,9 +807,7 @@
             text-align: center;
         }
 
-        /* ==========================================================================
-           9. FOOTER
-           ========================================================================== */
+
         footer {
             padding: 40px 10%;
             text-align: center;
@@ -870,9 +852,7 @@
             color: var(--text-muted);
         }
 
-        /* ==========================================================================
-           10. RESPONSIVENESS & MEDIA QUERIES
-           ========================================================================== */
+
         @media (max-width: 960px) {
             .hero-container {
                 flex-direction: column;
@@ -924,10 +904,10 @@
                 transform: translateY(-20px);
                 opacity: 0;
                 pointer-events: none;
-                transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), 
-                            opacity 0.3s ease, 
-                            background-color var(--transition-speed) ease, 
-                            border-color var(--transition-speed) ease, 
+                transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+                            opacity 0.3s ease,
+                            background-color var(--transition-speed) ease,
+                            border-color var(--transition-speed) ease,
                             box-shadow var(--transition-speed) ease;
             }
 
@@ -980,7 +960,7 @@
             }
         }
 
-        /* Cozy Image Carousel Styles */
+
         cozy-image-carousel {
             display: block;
             width: 100%;
@@ -1024,11 +1004,11 @@
             border-radius: inherit;
         }
 
-        /* Scanlines CRT screen shader effect */
+
         .scanlines {
             position: absolute;
             top: 0; left: 0; width: 100%; height: 100%;
-            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.12) 50%), 
+            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.12) 50%),
                         linear-gradient(90deg, rgba(255, 0, 0, 0.02), rgba(0, 255, 0, 0.01), rgba(0, 0, 255, 0.02));
             background-size: 100% 4px, 6px 100%;
             pointer-events: none;
@@ -1164,10 +1144,10 @@
 </head>
 <body>
 
-    <!-- CUSTOM COMPONENT: CLOUDS BACKGROUND -->
+
     <cozy-clouds></cozy-clouds>
 
-    <!-- HEADER / NAVIGATION -->
+
     <header>
         <a href="#" class="logo-container">
             <span>Lokesh Chaurasia</span>
@@ -1178,20 +1158,20 @@
                 <a href="#about" class="nav-link">About</a>
                 <a href="#contact" class="nav-link">Contact</a>
             </nav>
-            
-            <!-- Playful sun/moon theme selector -->
+
+
             <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle theme">
-                <!-- Sun Icon -->
+
                 <svg class="sun-icon" viewBox="0 0 24 24">
                     <path d="M12,18C11.11,18 10.26,17.8 9.5,17.45C11.56,16.5 13,14.42 13,12C13,9.58 11.56,7.5 9.5,6.55C10.26,6.2 11.11,6 12,6A6,6 0 0,1 18,12A6,6 0 0,1 12,18M20,8.69V4H15.31L12,0.69L8.69,4H4V8.69L0.69,12L4,15.31V20H8.69L12,23.31L15.31,20H20V15.31L23.31,12L20,8.69Z" />
                 </svg>
-                <!-- Moon Icon -->
+
                 <svg class="moon-icon" viewBox="0 0 24 24">
                     <path d="M12.3,1.2C10.1,0.9,7.8,1.4,5.9,2.7C3.1,4.6,1.4,7.8,1.1,11.2C0.7,15.5,2.9,19.6,6.8,21.5C9.4,22.8,12.4,23,15.1,22.1C18,21.1,20.4,18.9,21.6,16.1C22.8,13.2,22.6,9.9,21,7.4C20.6,6.8,19.8,6.5,19.1,6.8C18.4,7.1,18,7.9,18.2,8.6C18.8,10.6,18.6,12.7,17.7,14.5C16.8,16.4,15.1,17.8,13.1,18.4C11.1,19,8.9,18.7,7.1,17.6C5.1,16.4,3.8,14.4,3.4,12.1C3,9.8,3.7,7.5,5.1,5.7C6.1,4.4,7.6,3.6,9.2,3.3C9.9,3.2,10.4,2.6,10.3,1.9C10.2,1.2,9.6,0.7,8.9,0.8L12.3,1.2Z" />
                 </svg>
             </button>
 
-            <!-- Hamburger Button -->
+
             <button class="hamburger-btn" id="hamburgerBtn" aria-label="Open menu">
                 <span class="bar"></span>
                 <span class="bar"></span>
@@ -1200,9 +1180,8 @@
         </div>
 
     </header>
-    
 
-    <!-- HERO SECTION -->
+
     <section class="hero">
         <div class="hero-container">
             <div class="hero-text">
@@ -1213,11 +1192,11 @@
                     <cozy-btn text="Get In Touch" color="var(--primary-color)" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})"></cozy-btn>
                 </div>
             </div>
-            
+
             <div class="hero-visual">
                 <div class="lowpoly-frame">
                     <div class="lowpoly-canvas-container">
-                        <!-- CUSTOM COMPONENT: INTERACTIVE LOW-POLY IMAGE CAROUSEL -->
+
                         <cozy-image-carousel></cozy-image-carousel>
                     </div>
                 </div>
@@ -1225,15 +1204,15 @@
         </div>
     </section>
 
-    <!-- SINE WAVE SEPARATOR 1 (Transition to Showcase grid-bg) -->
+
     <cozy-wave-separator fill-color="var(--bg-color)" bg-color="var(--grid-bg)" direction="down"></cozy-wave-separator>
 
-    <!-- GAMES SHOWCASE SECTION -->
+
     <section class="showcase" id="games">
         <h2>My Stylized Games</h2>
         <p class="showcase-subtitle">Satisfying interactions and cozy atmospheres made from scratch.</p>
-        
-        <!-- Category Filter -->
+
+
         <div class="filter-bar">
             <button class="filter-btn active" data-filter="all">All Projects</button>
             <button class="filter-btn" data-filter="cozy">Cozy Dioramas</button>
@@ -1242,68 +1221,87 @@
         </div>
 
         <div class="grid-container">
-            <!-- REUSABLE COMPONENT: GAME CARD 1 -->
-            <game-card 
-                title="Poly Car Parkade" 
-                desc="A precision simulator featuring an autonomous AI traffic system, custom physics mechanics, level progression, and WebGL optimization." 
-                tags="Unity, Blender, C#, Mobile, WebGL"
+
+            <game-card
+                title="Demolition Derby"
+                desc="A 3D low-poly demolition derby built in Unity, featuring Car AI, collision damage, and destructible arena props."
+                tags="Unity, URP, C#, Low-Poly, WebGL"
                 category="physics"
-                play-url="https://lokesh7475.itch.io/poly-car-parkade"
-                images="images/parkade1.jpg,images/parkade2.jpg,images/parkade3.jpg,images/parkade4.jpg">
+                icon="car"
+                play-url="https://lokesh7475.itch.io/demolition-derby"
+                images="images/demolition_derby1.jpg,images/demolition_derby2.jpg,images/demolition_derby3.jpg,images/demolition_derby4.jpg"
+                highlights="Gameplay Programming & Collision System: Built a centralized collision handler using vector dot product checks to evaluate impact angles, rewarding T-bone and rear slams with higher damage multipliers while deduplicating multi-contact physics events within the same frame.;Autonomous Car AI: Engineered a priority-ordered AI controller combining edge/cliff avoidance, obstacle steering, target lock timers, post-hit reverse recovery, and displacement-based deadlock detection that unsticks wedged vehicles and transitions them into roam waypoints.;Destructible Props & Physics: Created multi-piece destructible arena props tuned with convex colliders, continuous collision detection, and layer-masked wheel raycasts for stable high-speed impacts.;Technical Art & WebGL Optimization: Modeled low-poly vehicles and environments, configured URP post-processing (ACES tonemapping and Bloom), and built a single-emitter world-space particle system using EmitParams for zero-allocation impact sparks alongside static batching and GPU instancing.">
             </game-card>
 
-            <!-- REUSABLE COMPONENT: GAME CARD 2 -->
-            <game-card 
-                title="Procedural Maze Generator" 
-                desc="A real-time Unity project that generates solvable, non-repetitive 3D mazes utilizing Randomized DFS and Recursive Backtrackers." 
+
+            <game-card
+                title="Poly Car Parkade"
+                desc="A low-poly 3D isometric car parking game made with Unity, featuring AI traffic, custom Blender assets, and WebGL optimization."
+                tags="Unity, Blender, C#, Isometric, WebGL"
+                category="physics"
+                icon="car"
+                play-url="https://lokesh7475.itch.io/poly-car-parkade"
+                images="images/parkade1.jpg,images/parkade2.jpg,images/parkade3.jpg,images/parkade4.jpg"
+                highlights="Custom 3D Asset Pipeline (Blender): Modeled, textured, and optimized all low-poly 3D vehicles, environment tiles, and obstacles from scratch in Blender for tight polygon and vertex control.;Smart AI Traffic System with Object Pooling: Architected a lightweight AI routing system to manage dynamic traffic obstacles, using object pooling to recycle vehicles and eliminate runtime GC stutters in WebGL.;Destructible & Code-Animated Barriers: Implemented breakaway barriers that shatter on vehicle impact and rotated boom barriers via C# scripts, avoiding heavy Animator component overhead.;GPU Instancing & Isometric Camera: Batched trees, architecture, and static parked cars via GPU Instancing, and tuned an Orthographic isometric camera with tight near/far clipping planes to reduce shadow overhead.;Custom Audio Engineering (Audacity): Mixed, edited, and mastered car engine loops and mechanical sound effects in Audacity for crisp audio with a small web-loading footprint.">
+            </game-card>
+
+
+            <game-card
+                title="Procedural Maze Generator"
+                desc="A real-time Unity procedural environment generator utilizing Randomized Depth-First Search and Recursive Backtracker algorithms."
                 tags="Unity, C#, Algorithms, Procedural"
                 category="cozy"
+                icon="maze"
                 play-url="https://lokesh7475.itch.io/maze-generator"
-                images="images/maze1.png,images/maze2.png">
+                images="images/maze1.png,images/maze2.png"
+                highlights="Procedural Generation: Developed a real-time procedural environment generator in Unity using Randomized Depth-First Search (DFS) and Recursive Backtracker algorithms.;Scalable Layout Architecture: Engineered a scalable generation system capable of producing unique, solvable, non-repetitive 3D maze layouts.;Level Design Prototype: Built as a lightweight, dynamic prototype to support advanced procedural level design tools.">
             </game-card>
 
-            <!-- REUSABLE COMPONENT: GAME CARD 3 -->
-            <game-card 
-                title="Bird Hunter" 
-                desc="An engaging arcade hunting game featuring dynamic bird flight AI, precision target shooting, and stylized low-poly environments." 
+
+            <game-card
+                title="Bird Hunter"
+                desc="An arcade bird hunting game featuring 5 distinct enemy archetypes, 10-tier weapon upgrades, unlockable arenas, and escalating waves."
                 tags="Unity, C#, Arcade, Low-Poly, WebGL"
                 category="physics"
+                icon="bird"
                 play-url="https://lokesh7475.itch.io/bird-hunter"
                 images="images/bird_hunter1.jpg,images/bird_hunter2.png,images/bird_hunter3.png,images/bird_hunter4.jpg"
-                highlights="Arcade Target Shooting Mechanics: Designed precision target acquisition and aiming logic with dynamic collision detection.;Dynamic Bird Flight AI: Implemented procedural flight patterns and randomized spawning behaviors for flying targets.;Cozy Low-Poly Aesthetic: Crafted stylized low-poly nature environments with ambient audio and particle collision visual feedback.">
+                highlights="Environment & Map Shop: Unlock distinct arenas featuring unique environmental hazards, faster enemy pacing, and score/coin multipliers scaling up to 2.0x.;10-Tier Weapon Progression: Upgrade Fire Rate and Reload Speed across 10 balanced levels with an exponential cost curve to keep pace with denser waves.;5 Distinct Enemy Archetypes: Face varied aerial targets including erratic sine-wave flyers, multi-hit armored birds, rapid diving predators, and high-value golden bonus targets.;Dynamic Time-Scaled Spawner & Economy: Wave difficulty, flock density, and bird tiers ramp continuously alongside a calibrated coin economy with zone multipliers and opt-in reward doublers.">
             </game-card>
 
-            <!-- REUSABLE COMPONENT: GAME CARD 4 -->
-            <game-card 
-                title="Legacy Flappy Bird Clone" 
-                desc="A desktop clone integrated with a Java gameplay loop and MySQL backend database leaderboard system." 
-                tags="Java, MySQL, Database, Retro"
+
+            <game-card
+                title="Legacy Flappy Bird Clone"
+                desc="A Java desktop game featuring Story levels, Free Mode, custom Figma UI assets, and a MySQL account and leaderboard backend."
+                tags="Java, MySQL, JDBC, Swing, Retro"
                 category="physics"
+                icon="bird"
                 source-url="https://github.com/Lokesh7475/Flappy_bird"
-                images="images/flappy1.png,images/flappy2.png,images/flappy3.png,images/flappy4.png,images/flappy5.png">
+                images="images/flappy1.png,images/flappy2.png,images/flappy3.png,images/flappy4.png,images/flappy5.png"
+                highlights="Multi-Mode Java Gameplay: Built Story levels (Level 1-3 progression) and Free Mode in Java Swing with custom keyboard/mouse input handlers and Figma-designed sprite and UI assets.;MySQL & JDBC Backend: Integrated a MySQL database (flappy_bird) using JDBC Stored Procedures (CallableStatement) and PreparedStatements for player signup, login, account updates, and session tracking.;Persistent Leaderboards & Priority Queue: Stored per-map run attempts and scores in SQL and managed score ordering with a custom linked-list Priority Queue implementation.">
             </game-card>
         </div>
     </section>
 
-    <!-- SINE WAVE SEPARATOR 2 (Transition back to bg-color) -->
+
     <cozy-wave-separator fill-color="var(--bg-color)" bg-color="var(--grid-bg)" direction="up"></cozy-wave-separator>
 
-    <!-- ABOUT & SKILLS SECTION -->
+
     <section class="about-section" id="about">
         <div class="about-container">
             <div class="about-profile">
                 <div class="avatar-frame">
-                    <!-- Cute game dev low-poly character avatar (vector) -->
+
                     <svg viewBox="0 0 24 24">
                         <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A2,2 0 0,1 14,6A2,2 0 0,1 12,8A2,2 0 0,1 10,6A2,2 0 0,1 12,4M12,18C8.67,18 5.8,16.39 4,13.9C4.03,11.23 9.33,9.8 12,9.8C14.67,9.8 19.97,11.23 20,13.9C18.2,16.39 15.33,18 12,18Z"/>
                     </svg>
                 </div>
             </div>
-            
+
             <div class="about-content">
                 <h2>My Creative Toolkit</h2>
                 <p>I build interactive dioramas and cozy game mechanics. Over the past 3 years, I've honed my pipeline between Unity's game logic, Blender's stylized flat-shading asset modeling, and Inkscape's grid vector UI layout. I focus on high-performance web and standalone games that wiggle, bounce, and react to players.</p>
-                
+
                 <div class="skills-grid">
                     <div class="skill-item">Unity & C#</div>
                     <div class="skill-item">Blender 3D</div>
@@ -1317,14 +1315,14 @@
 
     </section>
 
-    <!-- SINE WAVE SEPARATOR 3 (Transition back to grid-bg) -->
+
     <cozy-wave-separator fill-color="var(--bg-color)" bg-color="var(--grid-bg)" direction="down"></cozy-wave-separator>
 
-    <!-- CONTACT SECTION -->
+
     <section class="contact-section" id="contact">
         <h2>Let's Connect!</h2>
         <p>Feel free to reach out via email or any of my social channels below:</p>
-        
+
         <div class="contact-container" style="max-width: 800px;">
             <div class="social-connect-grid">
                 <a href="mailto:lokesh.gamedev.contact@gmail.com" class="social-connect-card" aria-label="Email Me">
@@ -1348,13 +1346,7 @@
                     <span>Itch.io</span>
                     <div class="social-handle">lokesh7475.itch.io</div>
                 </a>
-                <!-- <a href="https://twitter.com/yourhandle" target="_blank" rel="noopener noreferrer" class="social-connect-card" aria-label="Twitter">
-                    <svg viewBox="0 0 24 24">
-                        <path d="M22.46,6C21.69,6.35 20.86,6.58 20,6.69C20.88,6.16 21.56,5.32 21.88,4.31C21.05,4.81 20.13,5.16 19.16,5.36C18.37,4.5 17.26,4 16,4C13.65,4 11.73,5.92 11.73,8.29C11.73,8.63 11.77,8.96 11.84,9.27C8.28,9.09 5.11,7.38 3,4.79C2.63,5.42 2.42,6.16 2.42,6.94C2.42,8.43 3.17,9.75 4.33,10.5C3.62,10.5 2.96,10.3 2.38,10C2.38,10 2.38,10 2.38,10.03C2.38,12.11 3.86,13.85 5.82,14.24C5.46,14.34 5.08,14.39 4.69,14.39C4.42,14.39 4.15,14.36 3.89,14.31C4.43,16 6,17.26 7.89,17.29C6.43,18.45 4.58,19.13 2.56,19.13C2.22,19.13 1.88,19.11 1.54,19.07C3.44,20.29 5.7,21 8.12,21C16,21 20.33,14.46 20.33,8.79C20.33,8.6 20.33,8.42 20.32,8.23C21.16,7.63 21.88,6.87 22.46,6Z" />
-                    </svg>
-                    <span>Twitter / X</span>
-                    <div class="social-handle">@yourhandle</div>
-                </a> -->
+
                 <a href="https://www.linkedin.com/in/lokesh-chaurasia-a96387311/" target="_blank" rel="noopener noreferrer" class="social-connect-card" aria-label="LinkedIn">
                     <svg viewBox="0 0 640 640">
                         <path d="M512 96L127.9 96C110.3 96 96 110.5 96 128.3L96 511.7C96 529.5 110.3 544 127.9 544L512 544C529.6 544 544 529.5 544 511.7L544 128.3C544 110.5 529.6 96 512 96zM231.4 480L165 480L165 266.2L231.5 266.2L231.5 480L231.4 480zM198.2 160C219.5 160 236.7 177.2 236.7 198.5C236.7 219.8 219.5 237 198.2 237C176.9 237 159.7 219.8 159.7 198.5C159.7 177.2 176.9 160 198.2 160zM480.3 480L413.9 480L413.9 376C413.9 351.2 413.4 319.3 379.4 319.3C344.8 319.3 339.5 346.3 339.5 374.2L339.5 480L273.1 480L273.1 266.2L336.8 266.2L336.8 295.4L337.7 295.4C346.6 278.6 368.3 260.9 400.6 260.9C467.8 260.9 480.3 305.2 480.3 362.8L480.3 480z"/>
@@ -1366,12 +1358,11 @@
         </div>
     </section>
 
-    <!-- REUSABLE COMPONENT: MODAL OVERLAY -->
+
     <cozy-modal></cozy-modal>
     <cozy-wave-separator fill-color="var(--bg-color)" bg-color="var(--grid-bg)" direction="up"></cozy-wave-separator>
 
 
-    <!-- FOOTER -->
     <footer>
         <div class="footer-socials">
             <a href="mailto:lokesh.gamedev.contact@gmail.com" class="social-link" aria-label="Mail">
@@ -1385,40 +1376,20 @@
                 </svg>
             </a>
             <a href="https://lokesh7475.itch.io/" class="social-link" aria-label="Itch.io">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M135.9 98.8C114.2 111.7 71.4 160.8 71 173.7L71 195C71 222.1 96.3 245.8 119.2 245.8C146.8 245.8 169.7 223 169.7 195.8C169.7 222.9 191.9 245.8 219.5 245.8C247.1 245.8 268.5 223 268.5 195.8C268.5 222.9 292.1 245.8 319.7 245.8L320.2 245.8C347.8 245.8 371.4 223 371.4 195.8C371.4 222.9 392.9 245.8 420.4 245.8C447.9 245.8 470.2 223 470.2 195.8C470.2 222.9 493.2 245.8 520.7 245.8C543.7 245.8 569 222 569 195L569 173.7C568.6 160.8 525.8 111.6 504.1 98.7C436.7 96.4 389.9 96 320.1 96C250.3 96 155.1 97.1 135.9 98.8zM268.2 233.2C246.2 271.6 190.3 271.9 168.4 233.4C155.2 256.5 125.2 265.5 112.4 261.1C108.5 301.3 98.7 498.2 130.1 530.3C210.1 549 432.2 548.4 509.9 530.3C541.5 498 531.2 298.3 527.6 261.1C514.7 265.5 484.7 256.5 471.6 233.4C449.6 271.9 393.8 271.5 371.8 233.2C364.7 245.7 348.8 262.1 320 262.1C309.6 262.4 299.2 259.9 290.1 254.8C281 249.7 273.4 242.2 268.2 233.2L268.2 233.2zM226.6 287C243.1 287 257.7 287 275.8 306.8C305.1 303.8 334.7 303.8 364 306.8C382.2 287.1 396.8 287.1 413.2 287.1C465.5 287.1 478.4 364.6 497.1 431.5C514.4 493.7 491.6 495.2 463.1 495.2C421 493.6 397.6 463 397.6 432.4C358.3 438.8 295.7 441.2 242 432.4C242 463 218.7 493.6 176.5 495.2C148.1 495.1 125.3 493.6 142.6 431.5C161.3 364.5 174.2 287.1 226.5 287.1L226.5 287zM320 334.8C320 334.8 275.6 375.6 267.6 390L296.6 388.8L296.6 414.1C296.6 415.6 317.9 414.3 319.9 414.3C331.5 414.8 343.2 415.3 343.2 414.1L343.2 388.8L372.2 390C364.2 375.5 319.8 334.8 319.8 334.8L319.9 334.8z"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M135.9 98.8C114.2 111.7 71.4 160.8 71 173.7L71 195C71 222.1 96.3 245.8 119.2 245.8C146.8 245.8 169.7 223 169.7 195.8C169.7 222.9 191.9 245.8 219.5 245.8C247.1 245.8 268.5 223 268.5 195.8C268.5 222.9 292.1 245.8 319.7 245.8L320.2 245.8C347.8 245.8 371.4 223 371.4 195.8C371.4 222.9 392.9 245.8 420.4 245.8C447.9 245.8 470.2 223 470.2 195.8C470.2 222.9 493.2 245.8 520.7 245.8C543.7 245.8 569 222 569 195L569 173.7C568.6 160.8 525.8 111.6 504.1 98.7C436.7 96.4 389.9 96 320.1 96C250.3 96 155.1 97.1 135.9 98.8zM268.2 233.2C246.2 271.6 190.3 271.9 168.4 233.4C155.2 256.5 125.2 265.5 112.4 261.1C108.5 301.3 98.7 498.2 130.1 530.3C210.1 549 432.2 548.4 509.9 530.3C541.5 498 531.2 298.3 527.6 261.1C514.7 265.5 484.7 256.5 471.6 233.4C449.6 271.9 393.8 271.5 371.8 233.2C364.7 245.7 348.8 262.1 320 262.1C309.6 262.4 299.2 259.9 290.1 254.8C281 249.7 273.4 242.2 268.2 233.2L268.2 233.2zM226.6 287C243.1 287 257.7 287 275.8 306.8C305.1 303.8 334.7 303.8 364 306.8C382.2 287.1 396.8 287.1 413.2 287.1C465.5 287.1 478.4 364.6 497.1 431.5C514.4 493.7 491.6 495.2 463.1 495.2C421 493.6 397.6 463 397.6 432.4C358.3 438.8 295.7 441.2 242 432.4C242 463 218.7 493.6 176.5 495.2C148.1 495.1 125.3 493.6 142.6 431.5C161.3 364.5 174.2 287.1 226.5 287.1L226.5 287zM320 334.8C320 334.8 275.6 375.6 267.6 390L296.6 388.8L296.6 414.1C296.6 415.6 317.9 414.3 319.9 414.3C331.5 414.8 343.2 415.3 343.2 414.1L343.2 388.8L372.2 390C364.2 375.5 319.8 334.8 319.8 334.8L319.9 334.8z"/></svg>
             </a>
-            <!-- <a href="#" class="social-link" aria-label="Twitter">
-                <svg viewBox="0 0 24 24">
-                    <path d="M22.46,6C21.69,6.35 20.86,6.58 20,6.69C20.88,6.16 21.56,5.32 21.88,4.31C21.05,4.81 20.13,5.16 19.16,5.36C18.37,4.5 17.26,4 16,4C13.65,4 11.73,5.92 11.73,8.29C11.73,8.63 11.77,8.96 11.84,9.27C8.28,9.09 5.11,7.38 3,4.79C2.63,5.42 2.42,6.16 2.42,6.94C2.42,8.43 3.17,9.75 4.33,10.5C3.62,10.5 2.96,10.3 2.38,10C2.38,10 2.38,10 2.38,10.03C2.38,12.11 3.86,13.85 5.82,14.24C5.46,14.34 5.08,14.39 4.69,14.39C4.42,14.39 4.15,14.36 3.89,14.31C4.43,16 6,17.26 7.89,17.29C6.43,18.45 4.58,19.13 2.56,19.13C2.22,19.13 1.88,19.11 1.54,19.07C3.44,20.29 5.7,21 8.12,21C16,21 20.33,14.46 20.33,8.79C20.33,8.6 20.33,8.42 20.32,8.23C21.16,7.63 21.88,6.87 22.46,6Z" />
-                </svg>
-            </a> -->
+
             <a href="https://www.linkedin.com/in/lokesh-chaurasia-a96387311/" class="social-link" aria-label="LinkedIn">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M512 96L127.9 96C110.3 96 96 110.5 96 128.3L96 511.7C96 529.5 110.3 544 127.9 544L512 544C529.6 544 544 529.5 544 511.7L544 128.3C544 110.5 529.6 96 512 96zM231.4 480L165 480L165 266.2L231.5 266.2L231.5 480L231.4 480zM198.2 160C219.5 160 236.7 177.2 236.7 198.5C236.7 219.8 219.5 237 198.2 237C176.9 237 159.7 219.8 159.7 198.5C159.7 177.2 176.9 160 198.2 160zM480.3 480L413.9 480L413.9 376C413.9 351.2 413.4 319.3 379.4 319.3C344.8 319.3 339.5 346.3 339.5 374.2L339.5 480L273.1 480L273.1 266.2L336.8 266.2L336.8 295.4L337.7 295.4C346.6 278.6 368.3 260.9 400.6 260.9C467.8 260.9 480.3 305.2 480.3 362.8L480.3 480z"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M512 96L127.9 96C110.3 96 96 110.5 96 128.3L96 511.7C96 529.5 110.3 544 127.9 544L512 544C529.6 544 544 529.5 544 511.7L544 128.3C544 110.5 529.6 96 512 96zM231.4 480L165 480L165 266.2L231.5 266.2L231.5 480L231.4 480zM198.2 160C219.5 160 236.7 177.2 236.7 198.5C236.7 219.8 219.5 237 198.2 237C176.9 237 159.7 219.8 159.7 198.5C159.7 177.2 176.9 160 198.2 160zM480.3 480L413.9 480L413.9 376C413.9 351.2 413.4 319.3 379.4 319.3C344.8 319.3 339.5 346.3 339.5 374.2L339.5 480L273.1 480L273.1 266.2L336.8 266.2L336.8 295.4L337.7 295.4C346.6 278.6 368.3 260.9 400.6 260.9C467.8 260.9 480.3 305.2 480.3 362.8L480.3 480z"/></svg>
             </a>
         </div>
         <p>&copy; 2026 Lokesh Chaurasia. Made with ☕, low-poly geometries & cozy math.</p>
     </footer>
 
-    <!-- ==========================================================================
-       11. JAVASCRIPT: COMPONENTS & INTERACTIVE IMPLEMENTATION
-       ========================================================================== -->
-    <script>
-                /*
-        ==========================================================================
-        💡 GUIDE: HOW TO CUSTOMIZE YOUR CAROUSEL IMAGES
-        ==========================================================================
-        To configure the image carousel to display your custom game screenshots:
-        
-        - Place your screenshots in the `images/` directory.
-        - Scroll down to the `CozyImageCarousel` constructor and edit the `this.imageList` array:
-          
-          this.imageList = [
-              { name: 'My Game Title', src: 'images/my_screenshot.png' }
-          ];
-        ==========================================================================
-        */
 
-        // --- B. CUSTOM COMPONENT: CLOUDS BACKGROUND SYSTEM ---
+    <script>
+
+
         class CozyClouds extends HTMLElement {
             connectedCallback() {
                 this.style.position = 'absolute';
@@ -1457,15 +1428,15 @@
 
                 this.clouds = [];
                 this.stars = [];
-                
-                // Spawn 4 floating clouds
+
+
                 for (let i = 0; i < 4; i++) {
                     const cloud = this.createCloud(i);
                     this.appendChild(cloud);
                     this.clouds.push(cloud);
                 }
 
-                // Spawn 25 stars (only visible at night)
+
                 for (let i = 0; i < 25; i++) {
                     const star = this.createStar();
                     this.appendChild(star);
@@ -1479,12 +1450,12 @@
                 const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
                 svg.setAttribute('class', 'cloud-element');
                 svg.setAttribute('viewBox', '0 0 100 60');
-                
+
                 const width = 110 + Math.random() * 90;
-                const top = 8 + Math.random() * 45; // Spread on top half
+                const top = 8 + Math.random() * 45;
                 const left = -200 + (index * 380) + Math.random() * 100;
                 const speed = 0.25 + Math.random() * 0.35;
-                
+
                 svg.style.width = `${width}px`;
                 svg.style.height = `${width * 0.6}px`;
                 svg.style.top = `${top}%`;
@@ -1501,12 +1472,12 @@
             createStar() {
                 const div = document.createElement('div');
                 div.setAttribute('class', 'star-element');
-                
+
                 const size = 2 + Math.random() * 3.5;
                 const top = Math.random() * 92;
                 const left = Math.random() * 98;
                 const delay = Math.random() * 3;
-                
+
                 div.style.width = `${size}px`;
                 div.style.height = `${size}px`;
                 div.style.top = `${top}%`;
@@ -1531,7 +1502,6 @@
         customElements.define('cozy-clouds', CozyClouds);
 
 
-        // --- C. CUSTOM COMPONENT: COZY ANIMATED WAVE SEPARATOR ---
         class CozyWaveSeparator extends HTMLElement {
             static get observedAttributes() {
                 return ['fill-color', 'bg-color', 'height', 'speed', 'direction'];
@@ -1547,14 +1517,14 @@
             connectedCallback() {
                 const fill = this.getAttribute('fill-color') || 'var(--bg-color)';
                 const bg = this.getAttribute('bg-color') || 'var(--grid-bg)';
-                const direction = this.getAttribute('direction') || 'down'; 
-                
+                const direction = this.getAttribute('direction') || 'down';
+
                 this.innerHTML = `
                     <svg class="cozy-wave-svg" viewBox="0 0 1200 120" preserveAspectRatio="none" style="background-color: ${bg}; display: block; width: 100%; height: 80px; overflow: hidden; border: none; outline: none; margin: 0; padding: 0;">
                         <path fill="${fill}" />
                     </svg>
                 `;
-                
+
                 this.pathElement = this.querySelector('path');
                 this.svgElement = this.querySelector('svg');
 
@@ -1567,7 +1537,7 @@
                     direction: direction
                 };
 
-                // Optimize: intersection observer stops requestAnimationFrame loops when separator is off-screen!
+
                 this.observer = new IntersectionObserver((entries) => {
                     entries.forEach(entry => {
                         this.isVisible = entry.isIntersecting;
@@ -1603,14 +1573,14 @@
 
             animate() {
                 if (!this.isVisible) return;
-                
+
                 this.time += 0.008;
                 const width = 1200;
                 const config = this.config;
-                
+
                 let d = '';
                 if (config.direction === 'down') {
-                    // Wave at bottom of the section, filling the top
+
                     d = `M 0,0 V 45`;
                     for (let x = 0; x <= width; x += 15) {
                         let mainSwell = Math.sin(x * config.swellFreq + this.time * config.speed) * config.height;
@@ -1620,7 +1590,7 @@
                     }
                     d += ` V 0 H 0 Z`;
                 } else {
-                    // Wave at top of the section, filling the bottom
+
                     d = `M 0,120 V 75`;
                     for (let x = 0; x <= width; x += 15) {
                         let mainSwell = Math.sin(x * config.swellFreq + this.time * config.speed) * config.height;
@@ -1638,7 +1608,6 @@
         customElements.define('cozy-wave-separator', CozyWaveSeparator);
 
 
-        // --- D. CUSTOM COMPONENT: COZY SQUEEZE & STRETCH BUTTON ---
         class CozyBtn extends HTMLElement {
             static get observedAttributes() {
                 return ['color', 'text-color', 'width'];
@@ -1678,11 +1647,10 @@
         customElements.define('cozy-btn', CozyBtn);
 
 
-        // --- E. CUSTOM COMPONENT: LOW-POLY INTERACTIVE IMAGE CAROUSEL ---
         class CozyImageCarousel extends HTMLElement {
             constructor() {
                 super();
-                // Setup the image list (pointing to local images in images/)
+
                 this.imageList = [
                     { name: 'Bird Hunter', src: 'images/bird_hunter1.jpg' },
                     { name: 'Poly Car Parkade', src: 'images/parkade3.jpg' },
@@ -1692,14 +1660,14 @@
                 this.currentIndex = 0;
                 this.isPlaying = true;
                 this.slideInterval = null;
-                this.intervalTime = 4000; // 4 seconds
+                this.intervalTime = 4000;
                 this.isVisible = false;
             }
 
             connectedCallback() {
                 this.innerHTML = `
                     <div style="position: relative; width: 100%; height: 100%; border-radius: inherit;">
-                        <!-- Carousel Wrapper -->
+
                         <div class="carousel-track-wrapper">
                             <div class="carousel-images-track">
                                 ${this.imageList.map((img, idx) => `
@@ -1709,12 +1677,12 @@
                                 `).join('')}
                             </div>
                         </div>
-                        
-                        <!-- CRT Screen Filters -->
+
+
                         <div class="scanlines"></div>
                         <div class="glass-reflection"></div>
-                        
-                        <!-- Carousel Controls Overlay -->
+
+
                         <div class="carousel-controls-overlay">
                             <button class="carousel-nav-btn prev-btn" aria-label="Previous image">&larr;</button>
                             <button class="carousel-nav-btn play-btn" aria-label="Play/Pause">❚❚</button>
@@ -1728,7 +1696,7 @@
                 this.playBtn = this.querySelector('.play-btn');
                 this.label = this.querySelector('.carousel-name-label');
 
-                // Button listeners
+
                 this.querySelector('.prev-btn').addEventListener('click', (e) => {
                     e.stopPropagation();
                     this.cycleImage(-1);
@@ -1744,7 +1712,7 @@
                     this.togglePlay();
                 });
 
-                // Hover listeners to pause/resume auto-cycling
+
                 this.addEventListener('mouseenter', () => {
                     this.pauseAutoplay();
                 });
@@ -1754,10 +1722,10 @@
                     }
                 });
 
-                // Initialize view
+
                 this.updateSlide();
 
-                // Intersection Observer stops cycling when carousel is off-screen
+
                 this.observer = new IntersectionObserver((entries) => {
                     entries.forEach(entry => {
                         this.isVisible = entry.isIntersecting;
@@ -1780,11 +1748,11 @@
 
             updateSlide() {
                 if (!this.track) return;
-                
-                // Slide transition using transform translateX
+
+
                 this.track.style.transform = `translateX(-${this.currentIndex * 100}%)`;
-                
-                // Update text label
+
+
                 const activeImage = this.imageList[this.currentIndex];
                 if (this.label) {
                     this.label.textContent = activeImage.name;
@@ -1832,21 +1800,44 @@
         customElements.define('cozy-image-carousel', CozyImageCarousel);
 
 
-        // --- F. CUSTOM COMPONENT: SHOWCASE GAME CARD ---
+        const VECTOR_ICON_SVGS = {
+            car: `<rect x="25" y="26" width="50" height="20" rx="5" fill="none" stroke="var(--border-color)" stroke-width="3"/>
+                  <path d="M33,26 L38,15 L62,15 L67,26" fill="none" stroke="var(--border-color)" stroke-width="3" stroke-linejoin="round"/>
+                  <circle cx="38" cy="46" r="6" fill="var(--bg-color)" stroke="var(--border-color)" stroke-width="3"/>
+                  <circle cx="62" cy="46" r="6" fill="var(--bg-color)" stroke="var(--border-color)" stroke-width="3"/>`,
+            maze: `<rect x="20" y="10" width="60" height="40" rx="5" fill="none" stroke="var(--border-color)" stroke-width="3"/>
+                   <path d="M35,10 V30 H50 V20 H65 V40 H35 V50" fill="none" stroke="var(--border-color)" stroke-width="3" stroke-linejoin="round"/>
+                   <circle cx="27" cy="20" r="2.5" fill="var(--accent-color)"/>
+                   <circle cx="73" cy="40" r="2.5" fill="var(--primary-color)"/>`,
+            cargo: `<rect x="35" y="22" width="30" height="26" rx="4" fill="none" stroke="var(--border-color)" stroke-width="3"/>
+                    <path d="M35,22 L65,48 M65,22 L35,48" stroke="var(--border-color)" stroke-width="2"/>
+                    <path d="M15,13 L50,3 L85,13 L85,33 C85,46 50,56 50,56 C50,56 15,46 15,33 Z" fill="none" stroke="var(--border-color)" stroke-width="3" stroke-linejoin="round"/>`,
+            bird: `<circle cx="45" cy="30" r="14" fill="none" stroke="var(--border-color)" stroke-width="3"/>
+                   <circle cx="51" cy="25" r="2.5" fill="var(--border-color)"/>
+                   <path d="M59,28 L69,32 L59,36 Z" fill="var(--accent-color)" stroke="var(--border-color)" stroke-width="2"/>
+                   <path d="M31,30 C27,24 23,36 31,36 Z" fill="none" stroke="var(--border-color)" stroke-width="3" stroke-linejoin="round"/>
+                   <path d="M45,44 Q35,46 45,36" fill="none" stroke="var(--border-color)" stroke-width="3"/>`
+        };
+
+        function getVectorIconSVG(iconName) {
+            return VECTOR_ICON_SVGS[iconName] || VECTOR_ICON_SVGS.bird;
+        }
+
         class GameCard extends HTMLElement {
             connectedCallback() {
                 const title = this.getAttribute('title') || 'Untitled Game';
                 const desc = this.getAttribute('desc') || 'No description provided.';
                 const rawTags = this.getAttribute('tags') || '';
                 const category = this.getAttribute('category') || 'cozy';
-                
-                // Read custom links and assets from HTML attributes
+                const icon = this.getAttribute('icon') || 'bird';
+
+
                 const playUrl = this.getAttribute('play-url') || '';
                 const demoUrl = this.getAttribute('demo-url') || '';
                 const sourceUrl = this.getAttribute('source-url') || '';
                 const images = this.getAttribute('images') || '';
                 const highlightsAttr = this.getAttribute('highlights') || '';
-                
+
                 const tagsHTML = rawTags.split(',')
                     .map(tag => tag.trim())
                     .filter(tag => tag.length > 0)
@@ -1861,9 +1852,9 @@
                     mediaHTML = `<img src="${firstImage}" alt="${title} preview" style="width: 100%; height: 100%; object-fit: cover; border-radius: inherit; display: block;">`;
                 } else {
                     mediaHTML = `
-                        <!-- Vector Stylized Game Cover Placeholders -->
+
                         <svg viewBox="0 0 100 60" style="width: 80px; height: 80px; fill: var(--primary-color); opacity: 0.85;">
-                            ${this.getVectorIcon(title)}
+                            ${getVectorIconSVG(icon)}
                         </svg>
                     `;
                 }
@@ -1884,7 +1875,27 @@
                     </div>
                 `;
 
-                // Dispatch detailed game data for opening in modal
+
+                const cardImg = this.querySelector('.card-image img');
+                if (cardImg) {
+                    const showFallback = () => {
+                        const parent = cardImg.parentNode;
+                        if (parent) {
+                            parent.innerHTML = `
+
+                                <svg viewBox="0 0 100 60" style="width: 80px; height: 80px; fill: var(--primary-color); opacity: 0.85;">
+                                    ${getVectorIconSVG(icon)}
+                                </svg>
+                            `;
+                        }
+                    };
+                    cardImg.addEventListener('error', showFallback);
+                    if (cardImg.complete && cardImg.naturalWidth === 0) {
+                        showFallback();
+                    }
+                }
+
+
                 const detailsBtn = this.querySelector('.details-btn');
                 detailsBtn.addEventListener('click', (e) => {
                     e.stopPropagation();
@@ -1895,46 +1906,21 @@
                             desc: desc,
                             tags: rawTags.split(',').map(t => t.trim()),
                             category: category,
+                            icon: icon,
                             playUrl: playUrl,
                             demoUrl: demoUrl,
                             sourceUrl: sourceUrl,
-                            images: images ? images.split(',').map(img => img.trim()).filter(img => img.length > 0) : [],
-                            highlights: highlightsAttr ? highlightsAttr.split(';').map(h => h.trim()).filter(h => h.length > 0) : null
+                            images: imageList,
+                            highlights: highlightsAttr ? highlightsAttr.split(';').map(h => h.trim()).filter(h => h.length > 0) : []
                         }
                     });
                     this.dispatchEvent(event);
                 });
             }
-
-            getVectorIcon(title) {
-                // Different cartoon vector assets depending on the project
-                if (title.includes("Parking")) {
-                    return `<rect x="25" y="26" width="50" height="20" rx="5" fill="none" stroke="var(--border-color)" stroke-width="3"/>
-                            <path d="M33,26 L38,15 L62,15 L67,26" fill="none" stroke="var(--border-color)" stroke-width="3" stroke-linejoin="round"/>
-                            <circle cx="38" cy="46" r="6" fill="var(--bg-color)" stroke="var(--border-color)" stroke-width="3"/>
-                            <circle cx="62" cy="46" r="6" fill="var(--bg-color)" stroke="var(--border-color)" stroke-width="3"/>`;
-                } else if (title.includes("Maze")) {
-                    return `<rect x="20" y="10" width="60" height="40" rx="5" fill="none" stroke="var(--border-color)" stroke-width="3"/>
-                            <path d="M35,10 V30 H50 V20 H65 V40 H35 V50" fill="none" stroke="var(--border-color)" stroke-width="3" stroke-linejoin="round"/>
-                            <circle cx="27" cy="20" r="2.5" fill="var(--accent-color)"/>
-                            <circle cx="73" cy="40" r="2.5" fill="var(--primary-color)"/>`;
-                } else if (title.includes("Cargo")) {
-                    return `<rect x="35" y="22" width="30" height="26" rx="4" fill="none" stroke="var(--border-color)" stroke-width="3"/>
-                            <path d="M35,22 L65,48 M65,22 L35,48" stroke="var(--border-color)" stroke-width="2"/>
-                            <path d="M15,13 L50,3 L85,13 L85,33 C85,46 50,56 50,56 C50,56 15,46 15,33 Z" fill="none" stroke="var(--border-color)" stroke-width="3" stroke-linejoin="round"/>`;
-                } else { // Flappy Bird Clone / Default
-                    return `<circle cx="45" cy="30" r="14" fill="none" stroke="var(--border-color)" stroke-width="3"/>
-                            <circle cx="51" cy="25" r="2.5" fill="var(--border-color)"/>
-                            <path d="M59,28 L69,32 L59,36 Z" fill="var(--accent-color)" stroke="var(--border-color)" stroke-width="2"/>
-                            <path d="M31,30 C27,24 23,36 31,36 Z" fill="none" stroke="var(--border-color)" stroke-width="3" stroke-linejoin="round"/>
-                            <path d="M45,44 Q35,46 45,36" fill="none" stroke="var(--border-color)" stroke-width="3"/>`;
-                }
-            }
         }
         customElements.define('game-card', GameCard);
 
 
-        // --- G. CUSTOM COMPONENT: COZY MODAL SYSTEM ---
         class CozyModal extends HTMLElement {
             connectedCallback() {
                 this.style.position = 'fixed';
@@ -2108,7 +2094,7 @@
                         padding-right: 8px;
                         padding-bottom: 25px;
                     }
-                    /* Cozy custom scrollbar */
+
                     .modal-body::-webkit-scrollbar {
                         width: 8px;
                     }
@@ -2149,7 +2135,7 @@
                         font-weight: 500;
                         transition: color var(--transition-speed) ease;
                     }
-                    /* Responsiveness additions for small screens & landscapes */
+
                     @media (max-width: 480px) {
                         .modal-container {
                             padding: 25px 18px;
@@ -2174,91 +2160,50 @@
 
             open(gameData) {
                 const body = this.querySelector('.modal-body');
-                
+
                 let highlights = '';
                 let buttons = '';
 
-                // Highlights resolution (custom or fallback)
+
                 if (gameData.highlights && gameData.highlights.length > 0) {
-                    highlights = gameData.highlights.map(hl => `<li>${hl}</li>`).join('');
-                } else {
-                    if (gameData.title.includes('Parking')) {
-                        highlights = `
-                            <li><strong>AI Traffic System:</strong> Designed and implemented an autonomous traffic system, optimized via Object Pooling to eliminate runtime spawning stutter.</li>
-                            <li><strong>Custom Mechanics & Logic:</strong> Engineered a precision scoring system calculating rewards based on destination distance and vehicle angle. Built core Level Progression Manager and UI flows.</li>
-                            <li><strong>Physics & Animation:</strong> Implemented procedural code-based animations for moving boom barriers and destructible obstacles.</li>
-                            <li><strong>Asset Pipeline:</strong> Built a complete solo pipeline modeling/texturing in Blender and optimizing audio in Audacity.</li>
-                            <li><strong>Performance:</strong> Target WebGL bottlenecks by reducing draw calls and using GPU instancing for repetitive props.</li>
-                            <li><strong>VFX Polish:</strong> Integrated collision-state particle systems to enhance overall gameplay feel.</li>
-                        `;
-                    } else if (gameData.title.includes('Maze')) {
-                        highlights = `
-                            <li><strong>Procedural Generation:</strong> Generates solvable, non-repetitive 3D mazes on the fly in Unity.</li>
-                            <li><strong>Algorithmic Architecture:</strong> Utilized Randomized Depth-First Search (DFS) and Recursive Backtracker algorithms to construct paths.</li>
-                            <li><strong>Dynamic Rendering:</strong> Renders visual elements dynamically, maintaining low-overhead execution.</li>
-                        `;
-                    } else if (gameData.title.includes('Cargo')) {
-                        highlights = `
-                            <li><strong>System Architecture:</strong> Conceptualized a systems-heavy defense game loop focusing on cargo protection.</li>
-                            <li><strong>Event-Driven Design:</strong> Mapped out underlying mechanics utilizing event-driven architecture to keep code modular and decoupled.</li>
-                        `;
-                    } else { // Legacy Flappy Bird Clone / Default
-                        highlights = `
-                            <li><strong>Full-Stack Integration:</strong> Integrated gameplay logic with a backend Java application and a MySQL database to maintain leaderboards.</li>
-                            <li><strong>Persistent Leaderboard:</strong> Dynamic leaders table showing database communication and SQL integration.</li>
-                            <li><strong>Portfolio Strategy:</strong> Deprecated to prioritize advanced backend architecture, microservices, and complex procedural algorithms.</li>
-                        `;
-                    }
+                    highlights = gameData.highlights.map(hl => {
+                        const colonIdx = hl.indexOf(':');
+                        if (colonIdx > 0 && !hl.includes('<strong>')) {
+                            const label = hl.slice(0, colonIdx + 1);
+                            const rest = hl.slice(colonIdx + 1);
+                            return `<li><strong>${label}</strong>${rest}</li>`;
+                        }
+                        return `<li>${hl}</li>`;
+                    }).join('');
                 }
 
-                // Buttons resolution (custom attributes or fallback)
-                if (gameData.playUrl || gameData.demoUrl || gameData.sourceUrl) {
-                    let btnList = [];
-                    if (gameData.playUrl) {
-                        btnList.push(`<cozy-btn text="Play Now" color="var(--accent-color)" onclick="window.open('${gameData.playUrl}', '_blank')"></cozy-btn>`);
-                    }
-                    if (gameData.demoUrl) {
-                        btnList.push(`<cozy-btn text="View Demo" color="var(--accent-color)" onclick="window.open('${gameData.demoUrl}', '_blank')"></cozy-btn>`);
-                    }
-                    if (gameData.sourceUrl) {
-                        btnList.push(`<cozy-btn text="View Source Code" color="var(--primary-color)" onclick="window.open('${gameData.sourceUrl}', '_blank')"></cozy-btn>`);
-                    }
-                    
+
+                const btnList = [];
+                if (gameData.playUrl) {
+                    btnList.push(`<cozy-btn text="Play Now" color="var(--accent-color)" onclick="window.open('${gameData.playUrl}', '_blank')"></cozy-btn>`);
+                }
+                if (gameData.demoUrl) {
+                    btnList.push(`<cozy-btn text="View Demo" color="var(--accent-color)" onclick="window.open('${gameData.demoUrl}', '_blank')"></cozy-btn>`);
+                }
+                if (gameData.sourceUrl) {
+                    btnList.push(`<cozy-btn text="View Source Code" color="var(--primary-color)" onclick="window.open('${gameData.sourceUrl}', '_blank')"></cozy-btn>`);
+                }
+                if (btnList.length > 0) {
                     const widthPercent = btnList.length === 1 ? '100%' : btnList.length === 2 ? '48%' : '31%';
                     buttons = btnList.map(btn => btn.replace('cozy-btn', `cozy-btn width="${widthPercent}"`)).join('');
-                } else {
-                    if (gameData.title.includes('Parking')) {
-                        buttons = `
-                            <cozy-btn text="Play WebGL Demo" color="var(--accent-color)" width="48%" onclick="window.open('#', '_blank')"></cozy-btn>
-                            <cozy-btn text="View Source Code" color="var(--primary-color)" width="48%" onclick="window.open('#', '_blank')"></cozy-btn>
-                        `;
-                    } else if (gameData.title.includes('Maze')) {
-                        buttons = `
-                            <cozy-btn text="Play WebGL Demo" color="var(--accent-color)" width="48%" onclick="window.open('#', '_blank')"></cozy-btn>
-                            <cozy-btn text="View Source Code" color="var(--primary-color)" width="48%" onclick="window.open('#', '_blank')"></cozy-btn>
-                        `;
-                    } else if (gameData.title.includes('Cargo')) {
-                        buttons = `
-                            <cozy-btn text="View System Specs" color="var(--accent-color)" width="100%" onclick="window.open('#', '_blank')"></cozy-btn>
-                        `;
-                    } else { // Legacy Flappy Bird Clone / Default
-                        buttons = `
-                            <cozy-btn text="View Database Schema" color="var(--primary-color)" width="100%" onclick="window.open('#', '_blank')"></cozy-btn>
-                        `;
-                    }
                 }
 
-                // Media layout (carousel or static)
+
                 let slidesHTML = '';
                 let dotsHTML = '';
-                
+
                 if (gameData.images && gameData.images.length > 0) {
                     slidesHTML = gameData.images.map((img, idx) => `
                         <div class="carousel-slide" data-slide-index="${idx}">
                             <img src="${img}" alt="${gameData.title} screenshot ${idx + 1}" class="carousel-img">
                         </div>
                     `).join('');
-                    
+
                     dotsHTML = gameData.images.map((_, idx) => `
                         <div class="carousel-dot ${idx === 0 ? 'active' : ''}" data-index="${idx}"></div>
                     `).join('');
@@ -2266,7 +2211,7 @@
                     slidesHTML = `
                         <div class="carousel-slide">
                             <svg viewBox="0 0 100 60" style="width: 100px; height: 100px; fill: var(--primary-color);">
-                                ${this.getVectorIcon(gameData.title)}
+                                ${getVectorIconSVG(gameData.icon)}
                             </svg>
                         </div>
                     `;
@@ -2299,7 +2244,7 @@
                     </div>
                 `;
 
-                // Handle broken carousel images gracefully
+
                 const carouselImages = this.querySelectorAll('.carousel-img');
                 carouselImages.forEach(img => {
                     img.addEventListener('error', () => {
@@ -2307,14 +2252,14 @@
                         if (parent) {
                             parent.innerHTML = `
                                 <svg viewBox="0 0 100 60" style="width: 100px; height: 100px; fill: var(--primary-color);">
-                                    ${this.getVectorIcon(gameData.title)}
+                                    ${getVectorIconSVG(gameData.icon)}
                                 </svg>
                             `;
                         }
                     });
                 });
 
-                // Carousel animation logic
+
                 if (gameData.images && gameData.images.length > 1) {
                     const track = this.querySelector('.carousel-track');
                     const prevBtn = this.querySelector('.prev-btn');
@@ -2351,7 +2296,7 @@
                 }
 
                 this.style.display = 'flex';
-                this.offsetHeight; // Force reflow
+                this.offsetHeight;
                 this.overlay.style.opacity = '1';
                 this.container.style.opacity = '1';
                 this.container.style.transform = 'scale(1)';
@@ -2366,50 +2311,23 @@
                 }, 300);
             }
 
-            getVectorIcon(title) {
-                if (title.includes("Parking")) {
-                    return `<rect x="25" y="26" width="50" height="20" rx="5" fill="none" stroke="var(--border-color)" stroke-width="3"/>
-                            <path d="M33,26 L38,15 L62,15 L67,26" fill="none" stroke="var(--border-color)" stroke-width="3" stroke-linejoin="round"/>
-                            <circle cx="38" cy="46" r="6" fill="var(--bg-color)" stroke="var(--border-color)" stroke-width="3"/>
-                            <circle cx="62" cy="46" r="6" fill="var(--bg-color)" stroke="var(--border-color)" stroke-width="3"/>`;
-                } else if (title.includes("Maze")) {
-                    return `<rect x="20" y="10" width="60" height="40" rx="5" fill="none" stroke="var(--border-color)" stroke-width="3"/>
-                            <path d="M35,10 V30 H50 V20 H65 V40 H35 V50" fill="none" stroke="var(--border-color)" stroke-width="3" stroke-linejoin="round"/>
-                            <circle cx="27" cy="20" r="2.5" fill="var(--accent-color)"/>
-                            <circle cx="73" cy="40" r="2.5" fill="var(--primary-color)"/>`;
-                } else if (title.includes("Cargo")) {
-                    return `<rect x="35" y="22" width="30" height="26" rx="4" fill="none" stroke="var(--border-color)" stroke-width="3"/>
-                            <path d="M35,22 L65,48 M65,22 L35,48" stroke="var(--border-color)" stroke-width="2"/>
-                            <path d="M15,13 L50,3 L85,13 L85,33 C85,46 50,56 50,56 C50,56 15,46 15,33 Z" fill="none" stroke="var(--border-color)" stroke-width="3" stroke-linejoin="round"/>`;
-                } else { // Flappy Bird Clone / Default
-                    return `<circle cx="45" cy="30" r="14" fill="none" stroke="var(--border-color)" stroke-width="3"/>
-                            <circle cx="51" cy="25" r="2.5" fill="var(--border-color)"/>
-                            <path d="M59,28 L69,32 L59,36 Z" fill="var(--accent-color)" stroke="var(--border-color)" stroke-width="2"/>
-                            <path d="M31,30 C27,24 23,36 31,36 Z" fill="none" stroke="var(--border-color)" stroke-width="3" stroke-linejoin="round"/>
-                            <path d="M45,44 Q35,46 45,36" fill="none" stroke="var(--border-color)" stroke-width="3"/>`;
-                }
-            }
         }
         customElements.define('cozy-modal', CozyModal);
 
 
-        // ==========================================================================
-        // 12. INITIALIZATION, INTERACTIVE THEMES, FILTERS & PROGRESS BARS
-        // ==========================================================================
         document.addEventListener('DOMContentLoaded', () => {
 
-            // --- 1. GLOBAL DECOUPLED DIALOG LISTENER ---
+
             document.addEventListener('open-game-details', (e) => {
                 const modal = document.querySelector('cozy-modal');
                 if (modal) modal.open(e.detail);
             });
 
 
-            // --- 2. GAME LIST FILTER LOGIC ---
             const filterBtns = document.querySelectorAll('.filter-btn');
             const cardElements = document.querySelectorAll('.grid-container > game-card');
 
-            // Wrap game cards in visual wrapper divs to transition smoothly
+
             cardElements.forEach(card => {
                 const wrapper = document.createElement('div');
                 wrapper.className = 'card-wrapper';
@@ -2419,7 +2337,7 @@
 
             filterBtns.forEach(btn => {
                 btn.addEventListener('click', () => {
-                    // Toggle active class
+
                     filterBtns.forEach(b => b.classList.remove('active'));
                     btn.classList.add('active');
 
@@ -2432,7 +2350,7 @@
 
                         if (filter === 'all' || cardCategory === filter) {
                             wrapper.classList.remove('hide');
-                            // Small pop intro
+
                             wrapper.style.opacity = '0';
                             wrapper.style.transform = 'scale(0.95)';
                             setTimeout(() => {
@@ -2447,10 +2365,9 @@
             });
 
 
-            // --- 3. DYNAMIC DAY / NIGHT THEMING CYCLE ---
             const themeToggleBtn = document.getElementById('themeToggleBtn');
-            
-            // Default check from localStorage or settings
+
+
             let currentTheme = localStorage.getItem('cozy-theme') || 'day';
             document.documentElement.setAttribute('data-theme', currentTheme);
 
@@ -2461,7 +2378,7 @@
                 document.documentElement.setAttribute('data-theme', nextTheme);
                 localStorage.setItem('cozy-theme', nextTheme);
 
-                // Instantly update wave-separators
+
                 updateSeparators(nextTheme);
             });
 
@@ -2477,16 +2394,10 @@
                     }
                 });
             }
-            // Trigger once on startup to adjust dynamic color attributes
+
             updateSeparators(currentTheme);
 
 
-            // --- 4. LAZY LOADED PROGRESS BAR ANIMATIONS (Removed: Progress bars replaced with simple text badges) ---
-
-
-            // --- 5. INTERACTIVE CONTACT FORM MICRO-VALIDATIONS (Removed: Contact Form replaced with direct Social Links) ---
-
-            // --- 6. COZY MOBILE NAV HAMBURGER MENU ---
             const hamburgerBtn = document.getElementById('hamburgerBtn');
             const navMenu = document.getElementById('navMenu');
             const navLinks = document.querySelectorAll('.nav-link');
@@ -2496,7 +2407,7 @@
                     e.stopPropagation();
                     hamburgerBtn.classList.toggle('active');
                     navMenu.classList.toggle('active');
-                    
+
                     const isOpen = hamburgerBtn.classList.contains('active');
                     hamburgerBtn.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
                 });
